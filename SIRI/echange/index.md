@@ -1071,6 +1071,103 @@ l'insertion d'un numéro de version dans l'URL d'accès au service (avec
 type de gestion des versions à travers les URL est à négocier entre les
 partenaires impliqués dans l'échange.
 
+## Gestion des versions du profil SIRI FR
+
+<span class="mark">L’évolution des normes et du profil SIRI France dans
+le temps nécéssite de définir les règles permettant d’identifier la
+version d’un profil France SIRI.</span>
+
+<span class="mark">Une compatibilité ascendante devra être assurée entre
+les versions du profil. Il n'y a par contre aucune garantie de
+compatibilité "descendante" : on peut assurer qu'un client de version
+antérieure puisse toujours s'adresser à un serveur de version
+postérieure, mais l'inverse ne peut être réalisé.</span>
+
+<span class="mark">Le profil SIRI France intègre un mécanisme de gestion
+de version qui a plusieurs objectifs:</span>
+
+- <span class="mark">Permettre à un serveur de savoir suivant quel
+  profil il doit répondre à une requête client (en supportant plusieurs
+  versions ou en redirigeant les requêtes et donc sans contraindre
+  tousles clients à changer de version en même temps que lui) ;</span>
+
+- <span class="mark">Permettre à un serveur de signaler à un client
+  qu'il ne supporte pas la version demandée (plutôt que de lui répondre
+  avec une erreur) ;</span>
+
+- <span class="mark">Permettre à un client de gérer les réponses d'un
+  serveur d'une version antérieure.</span>
+
+<span class="mark">Le principe de gestion de version est simple : il
+s'appuie sur les identifiants de version proposés par SIRI dans les
+en-têtes de toutes les requêtes de service (ce champ est disponible pour
+chacune des ***xxxxRequestStructure*** sous la forme d'un attribut nommé
+***Version***) ainsi que de chacune des réponses correspondantes (ce
+champs est disponible pour chacune des ***xxxxDeliveryStructure,*** là
+aussi sous la forme d'un attribut nommé ***Version***).</span>
+
+<span class="mark"><u>Note</u> : il s'agit bien ici de l'attribut
+**Version** au niveau des services et non de l'attribut que l'on trouve
+sur la racine **Siri** du schéma, cette dernière n'étant pas accessible
+dans le cadre des échanges SOAP.</span>
+
+La codification de version proposée par SIRI est de la forme x.y :
+
+- x constitue le numéro de version majeure, soit en l'occurrence la
+  version de la norme (spécification technique (TS) précédemment),
+
+- y constitue le numéro de version mineure: <span class="mark">il est
+  potentiellement suivi d'une lettre (facultative) qui précise
+  éventuellement la version de l'XSD utilisée, on aura par exemple une
+  version ***2.1n*** pour indiquer la version ***2.1*** de SIRI et la
+  version ***n*** de l'XSD correspondant.</span>
+
+Par exemple pour SIRI 1, les versions 1.0, 1.2, 1.3 et 1.4, et pour SIRI
+2, la version 2.1 est actuellement disponible.
+
+<span class="mark">La codification de la version de profil se fait de la
+façon suivante : ***x.y:FR-a.b-c-d*** (par exemple
+"*2.1:FR-1.0*").</span>
+
+- <span class="mark">***x.y*** étant la version de SIRI (obligatoire):
+  le **x** est un entier et les **y** est un entier potentiellement
+  suivi d'une lettre.</span>
+
+- <span class="mark">***:*** est un délimiteur obligatoire.</span>
+
+- <span class="mark">***FR*** le digramme de la France (ISO 3166-1
+  [alpha-2](http://fr.wikipedia.org/wiki/ISO_3166-1_alpha-2))
+  (obligatoire).</span>
+
+- <span class="mark">***-*** est un délimiteur obligatoire</span>
+
+- <span class="mark">***a.b*** est la version du profil (obligatoire).
+  ***a*** et ***b*** sont des chiffres entiers.</span>
+
+- <span class="mark">***-*** est un délimiteur facultatif (doit être
+  omis si ni **c** ni **d** ne sont présents, obligatoire sinon).</span>
+
+- <span class="mark">**c** est le numéro de version du service concerné
+  (facultatif). Il est constitué d'un ou deux caractères numériques. Il
+  permettra d'identifier des possibles ajustements futurs spécifiques à
+  ce service.</span>
+
+- <span class="mark">***-*** est un délimiteur facultatif (doit être
+  omis si **d** n'est pas présent, mais est impératif si **d** est
+  présent).</span>
+
+- <span class="mark">**d** est le numéro de version le l'implémentation
+  locale (numéro de version logicielle du serveur SNCF, Transdev, RATP,
+  Keolis, du relais, etc.). **d** est constitué de chiffres et de "."
+  uniquement.</span>
+
+<span class="mark">Les exemples ci-dessous sont valides au titre de
+cette codification :</span>
+
+- <span class="mark">2.1:FR-1.0,</span>
+
+- <span class="mark">2.0:FR-1.0-1.</span>
+
 ## Cas des passages échus, à venir
 
 <span class="mark">L'utilisation des « OnwardCall » et « PreviousCall »,
