@@ -138,6 +138,7 @@ Ce document est structuré comme suit :
 - Service SIRI : Facility Monitoring (FM)
 - Service SIRI : Situation Exchange (SX)
 - Service SIRI : Control Actions (CA)
+- Annexe informative : Service SIRI : Production Timetable (PT)
 
 **NOTE IMPORTANTE** : Le profil France est un sous-ensemble de la norme SIRI 
 et ne possède pas de schéma XML (XSD) dédié. Pour toute validation de fichiers, 
