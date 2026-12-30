@@ -2276,9 +2276,11 @@ de simplifier la compatibilité avec certains systèmes existants.
 
 ### Réseau et sécurité
 
-<span class="mark">Cette section du profil France est principalement dédiée à la sécurisation des échanges SIRI entre systèmes, soit les cas d'usage identifiés suivants : Diffusion inter Systèmes, Diffusion Terminaux légers, Centrale de mobilité, Gestion des perturbations, Information PMR et Alimentation d'un concentrateur.</span>
+<mark>Cette section du profil France est principalement dédiée à la sécurisation des échanges SIRI entre systèmes, soit les cas d'usage identifiés suivants : Diffusion inter Systèmes, Diffusion Terminaux légers, Centrale de mobilité, Gestion des perturbations, Information PMR et Alimentation d'un concentrateur.</mark>
 
-<span class="mark"><p>La gestion de la sécurité et du contrôle d'accès n'est pas à proprement parler du ressort de SIRI, mais repose sur la couche de transport réseau retenue. Elle doit faire l'objet d'une étude par les reponsables de sécurité du réseau des systèmes échangeant des flux SIRI.</p><p>SIRI étant un protocole inter-systèmes, la sécurité des échanges sont souvent le fruit d'un accord entre les deux parties prenantes des échanges.</p></span>
+<mark>La gestion de la sécurité et du contrôle d'accès n'est pas à proprement parler du ressort de SIRI, mais repose sur la couche de transport réseau retenue. Elle doit faire l'objet d'une étude par les reponsables de sécurité du réseau des systèmes échangeant des flux SIRI.</mark>
+
+<mark>SIRI étant un protocole inter-systèmes, la sécurité des échanges sont souvent le fruit d'un accord entre les deux parties prenantes des échanges.</mark>
 
 <div class="no_h">
 
@@ -2287,9 +2289,13 @@ de simplifier la compatibilité avec certains systèmes existants.
 
 </div>
 
-<span class="mark">Cette solution est peu coûteuse et simple à mettre en oeuvre, car elle ne repose que sur une configuration du serveur HTTP. À noter qu'elle n'est pas suffisante seule, elle doit s'accompagner de la mise en place des autres règles de sécurité standard.</span>
+<mark>Cette solution est peu coûteuse et simple à mettre en oeuvre, car elle ne repose que sur une configuration du serveur HTTP. À noter qu'elle n'est pas suffisante seule, elle doit s'accompagner de la mise en place des autres règles de sécurité standard.</mark>
 
-<span class="mark"><p>Pour les entêtes HTTP, il est fortement conseillé d'utiliser la même structure standard pour tout échange au profil France de type 'X-Siri-Requestor' qui reprend la valeur du 'RequestorRef' (ou celle du 'ProducerRef' dans les notifications), se trouvant dans le contenu XML.</p><p>Une telle identification, avant la lecture du XML, permet de mettre en place toutes les mesures de sécurité nécessaires en amont du serveur SIRI et la lecture des échanges.</p><p>Le profil France recommande un paramétrage comme ci-dessous :</p></span>
+<mark>Pour les entêtes HTTP, il est fortement conseillé d'utiliser la même structure standard pour tout échange au profil France de type 'X-Siri-Requestor' qui reprend la valeur du 'RequestorRef' (ou celle du 'ProducerRef' dans les notifications), se trouvant dans le contenu XML.</mark>
+
+<mark>Une telle identification, avant la lecture du XML, permet de mettre en place toutes les mesures de sécurité nécessaires en amont du serveur SIRI et la lecture des échanges.</mark>
+
+<mark>Le profil France recommande un paramétrage comme ci-dessous :</mark>
 
 ```xml
 curl --header 'X-Siri-RequestorRef: diffusion-ecran' --header 'Content-Type: application/xml' -d@- https://serveur.link/exchange.point/siri <<XML
@@ -2308,10 +2314,14 @@ curl --header 'X-Siri-RequestorRef: diffusion-ecran' --header 'Content-Type: app
 </S:Envelope>
 XML
 ```
-<span class="mark"><p>En outre, il est important de rappeler que les valeurs utilisées pour les éléments tels que 'RequestorRef' ou 'ProducerRef', etc. doivent être considérées comme des clés d'accès par les utilisateurs, appplications, etc. <strong>sauf en cas de valeurs publiquement diffusées comme pour l'open data</strong> alimentant le Point d'Accès National aux données de transport (PAN, transport.data.gouv). En tant que clés d'accès, elles doivent donc être créées, stockées, diffusées avec les règles de sécurité qui s'imposent pour ce genre d'objets.</p>
-<p>Ces valeurs devraient également contenir des caractères aléatoires et il est conseillé qu'elles soient donc de la forme "fluxprive-Pu9kaosh2thu3pohs4chaeph" plutôt que "fluxprive".</p></span>
 
-<span class="mark"><p>En complément de ces éléments, on retrouve tous les éléments de sécurité classique du monde du Web : firewall, architecture avec DMZ, etc. Cependant ces éléments n'ont pas d’impact sur les échanges SIRI eux-mêmes et sont du ressort de chaque intervenant (points sur lesquels ils auront une parfaite autonomie).</p><p>Si certains souhaitent privilégier des mécanismes de sécurité plus robustes pour leurs flux privés, ils pourraient s'inspirer des recommandations faites par le profil [suisse](https://www.oev-info.ch/sites/default/files/2023-04/siri_realisation-guide_pt_ch_v0.9.0.pdf).</p></span>
+<mark>En outre, il est important de rappeler que les valeurs utilisées pour les éléments tels que 'RequestorRef' ou 'ProducerRef', etc. doivent être considérées comme des clés d'accès par les utilisateurs, appplications, etc. <strong>sauf en cas de valeurs publiquement diffusées comme pour l'open data</strong> alimentant le Point d'Accès National aux données de transport (PAN, transport.data.gouv). En tant que clés d'accès, elles doivent donc être créées, stockées, diffusées avec les règles de sécurité qui s'imposent pour ce genre d'objets.</mark>
+
+<mark>Ces valeurs devraient également contenir des caractères aléatoires et il est conseillé qu'elles soient donc de la forme "fluxprive-Pu9kaosh2thu3pohs4chaeph" plutôt que "fluxprive".</mark>
+
+<mark>En complément de ces éléments, on retrouve tous les éléments de sécurité classique du monde du Web : firewall, architecture avec DMZ, etc. Cependant ces éléments n'ont pas d’impact sur les échanges SIRI eux-mêmes et sont du ressort de chaque intervenant (points sur lesquels ils auront une parfaite autonomie).</mark>
+
+<mark>Si certains souhaitent privilégier des mécanismes de sécurité plus robustes pour leurs flux privés, ils pourraient s'inspirer des recommandations faites par le profil [suisse](https://www.oev-info.ch/sites/default/files/2023-04/siri_realisation-guide_pt_ch_v0.9.0.pdf).</mark>
 
 <div class="no_h">
 
@@ -2333,12 +2343,12 @@ pas d’impact fonctionnel).
 
 ### Contrôle d'accès (niveau applicatif)
 
-<span class="mark">La norme SIRI impose que tous les messages échangés
-contiennent l'identifiant de celui qui l'a émis.</span>
+<mark>La norme SIRI impose que tous les messages échangés
+contiennent l'identifiant de celui qui l'a émis.</mark>
 
-<span class="mark">Cet identifiant peut être utilisé pour réaliser un
+<mark>Cet identifiant peut être utilisé pour réaliser un
 contrôle d'accès pour, par exemple, ne permettre à un système distant de
-n'accéder qu'à certaines lignes ou certains arrêts.</span>
+n'accéder qu'à certaines lignes ou certains arrêts.</mark>
 
 <div class="no_h">
 
