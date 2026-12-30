@@ -292,12 +292,9 @@ référence aux concepts Transmodel \[R1\] suivants :
 
 - Pole Monomodal (STOP PLACE).
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | DEF.1 | Chacun de ces points d’arrêt doit disposer d’un identifiant spécifique indépendamment de son type. |
-|-------|----------------------------------------------------------------------------------------------------|
-
-</div>
 
 Le point d’arrêt physique peut être ou non rattaché à un point d’arrêt
 logique, selon les implémentations, par l’intermédiaire d’une
@@ -1418,20 +1415,24 @@ class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 
 **Règles de gestion**
 
-<table class="no_h">
+<table>
 <colgroup>
 <col style="width: 4%" />
 <col style="width: 95%" />
 </colgroup>
 <thead>
 <tr class="header">
-<th>CU-1</th>
-<th>Si le service SX est disponible, toute information diffusée via GM
-doit aussi l’être en SX</th>
+<th>Numéro</th>
+<th>Intitulé de la règle</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td>CU-1</td>
+<td>Si le service SX est disponible, toute information diffusée via GM
+doit aussi l'être en SX</td>
+</tr>
+<tr class="even">
 <td>CU-2</td>
 <td><p>Si le service SIRI SX est implémenté, GM ne devient qu'un service
 pour compatibilité avec les systèmes ne sachant pas recevoir du SX.</p>
@@ -1949,13 +1950,10 @@ La liste des identifiants secondaires est spécifique à chaque
 fournisseur. Voir aussi PrivateCode du GroupOfEntities pour les
 identifiants alternatifs:
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | KL-1 | Les KeyList ne sont à utiliser que s'il y a plusieurs identifiants alternatifs, et si elles sont utilisées, le PrivateCode doit impérativement être aussi renseigné.                                              |
-|------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | KL-2 | Il est interdit, dans le profil, d’utiliser le système de clé/valeur pour décrire des informations qui pourraient être fournies avec des attributs SIRI existants (même s’ils ne sont pas retenus par le profil). |
-
-</div>
 
 #### Structure Extension
 
@@ -2037,21 +2035,25 @@ Ainsi, la norme SIRI propose deux méthodes pour accéder à l'information
   * a) un mécanisme de notification à deux phases (fetched delivery) : lors d'une évolution des données on reçoit une indication de « mise à jour disponible » et on peut alors aller chercher les données en question auprès du serveur, via une nouvelle requête ;
   * b) un mécanisme de notification à une phase (direct delivery) : lors d'une évolution des données on reçoit directement les données mises à jour.
 
-<table class="no_h">
+<table>
 <colgroup>
 <col style="width: 7%" />
 <col style="width: 92%" />
 </colgroup>
 <thead>
 <tr class="header">
-<th>R001</th>
-<th><mark>Dans le cadre du profil SIRI France, tout système implémentant
-SIRI devra impérativement, lorsqu’implémenter, utiliser le <u>mécanisme
-de requête directe</u>.</mark></th>
+<th>Numéro</th>
+<th>Intitulé de la règle</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td>R001</td>
+<td><mark>Dans le cadre du profil SIRI France, tout système implémentant
+SIRI devra impérativement, lorsqu'implémenter, utiliser le <u>mécanisme
+de requête directe</u>.</mark></td>
+</tr>
+<tr class="even">
 <td>R005</td>
 <td><p><mark>De même, tout nouveau système (en particulier les
 concentrateurs) devra proposer un service d’abonnement conformément à la
@@ -2133,12 +2135,9 @@ retour de l’appel fonctionnel SOAP).</span>
 segmenter les messages (découper un grand message en un ensemble de
 messages plus petits, qu'il faudra ré-assembler).</span>
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | R020 | <span class="mark">La segmentation des messages peut être intéressante si les échanges sont réalisés sur des réseaux de communication fortement contraints, mais ne présente pas d'intérêt dans le cadre du profil France, et n'est donc **pas retenue**.</span> |
-|------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-
-</div>
 
 ### Vérification de la disponibilité des partenaires
 
@@ -2166,24 +2165,28 @@ d’assurer cette surveillance :
     message pendant une durée supérieure au délai paramétré, c'est que
     la communication avec le système distant n'est plus possible.
 
-<table class="no_h">
+<table>
 <colgroup>
 <col style="width: 7%" />
 <col style="width: 92%" />
 </colgroup>
 <thead>
 <tr class="header">
-<th>R025</th>
-<th><p><mark>Dans le cadre du profil SIRI France, le <u>mécanisme de
-requête de vérification d'état</u> (service CheckStatus) est retenu.
-Tout serveur SIRI devra donc implémenter ce mécanisme.</mark></p>
-<p><mark>Par contre cela n’est pas une obligation pour les clients :
-cela pourra toutefois être envisagé dans la cadre de la gestion
-d’abonnement pour vérifier la disponibilité d’un abonné.</mark></p></th>
+<th>Numéro</th>
+<th>Intitulé de la règle</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td>R025</td>
+<td><p><mark>Dans le cadre du profil SIRI France, le <u>mécanisme de
+requête de vérification d'état</u> (service CheckStatus) est retenu.
+Tout serveur SIRI devra donc implémenter ce mécanisme.</mark></p>
+<p><mark>Par contre cela n'est pas une obligation pour les clients :
+cela pourra toutefois être envisagé dans la cadre de la gestion
+d'abonnement pour vérifier la disponibilité d'un abonné.</mark></p></td>
+</tr>
+<tr class="even">
 <td>R030</td>
 <td><mark>Les implémentations devront toutefois s'engager à appeler
 régulièrement la requête de vérification d'état, au moins dès qu'elles
@@ -2197,15 +2200,12 @@ n'ont plus eu d’échange avec le système distant depuis un certain temps
 
 <span class="mark">Dans le cadre du profil SIRI France :</span>
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | R035 | <span class="mark">Le champ facultatif au niveau SIRI «Status» sera toujours présent, dans le profil France, et égal à « true » si le système est parfaitement opérationnel, et à « false » s’il est en mesure de recevoir les requêtes, mais dans l'impossibilité d'y apporter une réponse (contact avec le gestionnaire de données perdu, etc.)</span> |
-|------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | R040 | <span class="mark">Le champ facultatif au niveau «ErrorCondition» reste facultatif, au niveau du profil France, si aucune erreur n’est détectée, mais devra obligatoirement être présent et instancié à chaque fois qu'une erreur sera détectée.</span>                                                                                                  |
 | R045 | <span class="mark">Les champs facultatifs de «SuccessInfoGroup» restent facultatifs.</span>                                                                                                                                                                                                                                                              |
 | R050 | <span class="mark">Le champ facultatif au niveau SIRI «ServiceStartedTime» sera toujours présent dans le profil France, et instancié avec l'heure du dernier démarrage du système.</span>                                                                                                                                                                |
-
-</div>
 
 ### Utilisation des WSDL
 
@@ -2213,12 +2213,9 @@ Les WSDL introduites ci-dessus, permettent de décrire complètement
 l'interface des services SIRI dans le contexte de Web Service de type
 SOAP.
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | R055 | <span class="mark">Dans le cadre du profil France, seuls les encodages *RPC-Literal* et *Document-Literal-Wrapped* sont supportés.</span> |
-|------|-------------------------------------------------------------------------------------------------------------------------------------------|
-
-</div>
 
 ### Gestion des filtres multiples
 
@@ -2245,12 +2242,9 @@ un mécanisme de filtres multiples permettant aux clients de recevoir,
 dans une unique notification, les informations issues de l'ensemble des
 abonnements : c'est le mécanisme de filtres multiples sur un abonnement.
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | R060 | <span class="mark">En cohérence avec le choix des notifications à une phase, le profil SIRI France retient ce <u>mécanisme de filtres multiples</u> qui devra donc être mis en œuvre à chaque fois que les services d'abonnement seront retenus (cela permettra de recevoir plusieurs informations dans une même réponse ou notification, et donc limiter le nombre de messages).</span> |
-|------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-
-</div>
 
 ### Structuration XML
 
@@ -2258,21 +2252,15 @@ La spécification SIRI propose, la possibilité de « déstructurer »
 l'arborescence XML pour la rendre « plate » (« flat XML »), et ce, afin
 de simplifier la compatibilité avec certains systèmes existants.
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | R065 | <span class="mark">Cette option de XML à plat (« flat XML ») n'est pas retenue dans le cadre du profil SIRI France.</span> |
-|------|----------------------------------------------------------------------------------------------------------------------------|
-
-</div>
 
 ### Identification de la version de SIRI
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | R070 | <span class="mark">La version de SIRI utilisée dans le cadre du profil SIRI France est la version 2.1.</span> |
-|------|---------------------------------------------------------------------------------------------------------------|
-
-</div>
 
 ### Réseau et sécurité
 
@@ -2280,12 +2268,9 @@ de simplifier la compatibilité avec certains systèmes existants.
 
 <span class="mark"><p>La gestion de la sécurité et du contrôle d'accès n'est pas à proprement parler du ressort de SIRI, mais repose sur la couche de transport réseau retenue. Elle doit faire l'objet d'une étude par les reponsables de sécurité du réseau des systèmes échangeant des flux SIRI.</p><p>SIRI étant un protocole inter-systèmes, la sécurité des échanges sont souvent le fruit d'un accord entre les deux parties prenantes des échanges.</p></span>
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | R075 | <span class="mark">A minima, la mise en place de filtres sur les adresses IP (ou des plages d'adresses IP), complétés par l'utilisation d'un canal crypté HTTPS, est recommandée.</span> |
-|------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-
-</div>
 
 <span class="mark">Cette solution est peu coûteuse et simple à mettre en oeuvre, car elle ne repose que sur une configuration du serveur HTTP. À noter qu'elle n'est pas suffisante seule, elle doit s'accompagner de la mise en place des autres règles de sécurité standard.</span>
 
@@ -2313,12 +2298,9 @@ XML
 
 <span class="mark"><p>En complément de ces éléments, on retrouve tous les éléments de sécurité classique du monde du Web : firewall, architecture avec DMZ, etc. Cependant ces éléments n'ont pas d’impact sur les échanges SIRI eux-mêmes et sont du ressort de chaque intervenant (points sur lesquels ils auront une parfaite autonomie).</p><p>Si certains souhaitent privilégier des mécanismes de sécurité plus robustes pour leurs flux privés, ils pourraient s'inspirer des recommandations faites par le profil [suisse](https://www.oev-info.ch/sites/default/files/2023-04/siri_realisation-guide_pt_ch_v0.9.0.pdf).</p></span>
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | R080 | <span class="mark">Par contre, dans tous les cas, les services SIRI France seront accessibles à partir d'une liaison Web classique et ne nécessiteront donc pas la mise en place de liaisons spécialisées, d'abonnement à un gestionnaire de réseau spécifique, ni d'utilisation de réseaux point à point (RTC, etc.) sauf accord entre les parties.</span> |
-|------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-
-</div>
 
 Ces recommandations valent de façon générale pour tous les accès SIRI
 indépendamment des cas d'utilisation : il est souhaitable que le mode
@@ -2340,8 +2322,6 @@ contiennent l'identifiant de celui qui l'a émis.</span>
 contrôle d'accès pour, par exemple, ne permettre à un système distant de
 n'accéder qu'à certaines lignes ou certains arrêts.</span>
 
-<div class="no_h">
-
 <table>
 <colgroup>
 <col style="width: 7%" />
@@ -2349,8 +2329,14 @@ n'accéder qu'à certaines lignes ou certains arrêts.</span>
 </colgroup>
 <thead>
 <tr>
-<th>R085</th>
-<th><p><mark>Dans le cadre du profil France, un tel contrôle sera
+<th>Numéro</th>
+<th>Intitulé de la règle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R085</td>
+<td><p><mark>Dans le cadre du profil France, un tel contrôle sera
 possible, mais ne pourra porter que :</mark></p>
 <ul>
 <li><p><mark>sur des <strong>arrêts</strong> identifiés,</mark></p></li>
@@ -2359,32 +2345,23 @@ possible, mais ne pourra porter que :</mark></p>
 les informations fournies par un exploitant donné pour les cas où le
 système SIRI propose des informations issues de plusieurs
 exploitants).</mark></p></li>
-</ul></th>
+</ul></td>
 </tr>
-</thead>
-<tbody>
 </tbody>
 </table>
-
-</div>
 
 <span class="mark">Les éventuelles informations de restrictions devront
 être communiquées aux personnes en charge de la gestion et de
 l'exploitation du système client concerné.</span>
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | R090 | <span class="mark">Toutefois, cet échange sera réalisé par courrier ou par mail, mais sans utiliser les structures d'autorisation (« ***permission structures »***) proposées par SIRI et dont l'implémentation ne correspond pas à un besoin exprimé en France (pour mémoire les « ***permission structures »*** permettent à un client de demander **dynamiquement** « quelles sont les informations auxquelles j'ai droit » -.).</span> |
-|------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-
-</div>
 
 ### Gestion des erreurs
 
 La gestion des erreurs constitue un point important, auquel SIRI apporte
 une réponse claire et précise.
-
-<div class="no_h">
 
 <table>
 <colgroup>
@@ -2393,21 +2370,23 @@ une réponse claire et précise.
 </colgroup>
 <thead>
 <tr class="header">
-<th>R095</th>
-<th><p><mark>Toute anomalie détectée par le serveur devra donner lieu à
-la génération d'un message d’erreur précisant le problème (« service
-SIRI non implémenté », « accès non autorisé », « service temporairement
-indisponible », etc.).</mark></p>
-<p><mark>De façon à être précise, toute réponse à une requête devra
-indiquer si elle a pu être traitée normalement ou si une quelconque
-erreur a été rencontrée.</mark></p></th>
+<th>Numéro</th>
+<th>Intitulé de la règle</th>
 </tr>
 </thead>
 <tbody>
+<tr class="odd">
+<td>R095</td>
+<td><p><mark>Toute anomalie détectée par le serveur devra donner lieu à
+la génération d'un message d'erreur précisant le problème (« service
+SIRI non implémenté », « accès non autorisé », « service temporairement
+indisponible », etc.).</mark></p>
+<p><mark>De façon à être précise, toute réponse à une requête devra
+indiquer si elle a pu être traitée normalement ou si une quelconque
+erreur a été rencontrée.</mark></p></td>
+</tr>
 </tbody>
 </table>
-
-</div>
 
 Le tableau ci-dessous détaille chacun des codes d'erreur proposés par
 SIRI :
@@ -2489,8 +2468,6 @@ de requête introduite par SIRI 2.</p></td>
 
 <span class="mark">Dans le cadre du profil SIRI France :</span>
 
-<div class="no_h">
-
 <table>
 <colgroup>
 <col style="width: 7%" />
@@ -2498,8 +2475,14 @@ de requête introduite par SIRI 2.</p></td>
 </colgroup>
 <thead>
 <tr class="header">
-<th>R100</th>
-<th><p><mark>Pour les services fonctionnels, le champ facultatif «
+<th>Numéro</th>
+<th>Intitulé de la règle</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R100</td>
+<td><p><mark>Pour les services fonctionnels, le champ facultatif «
 <strong>Status</strong> » (dans le
 <em><strong>DeliveryStatusGroup</strong></em> défini par la structure
 <em><strong>AbstractServiceDeliveryStructure</strong></em> utilisée pour
@@ -2512,14 +2495,10 @@ normalement,</mark></p></li>
 abonnements, un éventuel problème détecté, comme une indisponibilité
 temporaire, donnera lieu à l'émission d'une notification sans données,
 mais signalant le problème).</mark></p></li>
-</ul></th>
+</ul></td>
 </tr>
-</thead>
-<tbody>
 </tbody>
 </table>
-
-</div>
 
 <span class="mark">Ce champ signale qu'un problème a été rencontré, et
 non qu'il n'y a pas de réponse : il peut donc être positionné à
@@ -2534,22 +2513,16 @@ liste d'arrêts. Dans ce cas aussi, un « **Status** » à « **false »**
 dans l'entête signifie qu'il y a une des réponses portant une erreur, et
 non qu'il n'y a pas de réponse.</span>
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | R105 | <span class="mark">Le champ facultatif « **ErrorCondition** » reste facultatif, mais devra être présent et instancié à chaque fois qu'une erreur sera détectée.</span>           |
-|------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | R110 | <span class="mark">La liste des codes erreur à supporter dans le cadre du profil France est détaillée dans le tableau ci-dessous.</span>                                         |
 | R115 | <span class="mark">S'il ne s'agit pas d'un service optionnel non implémenté, le champ « **OtherError** » précisera sous forme textuelle la nature de l'erreur rencontrée.</span> |
 
-</div>
-
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | R120 | <span class="mark">Le champ facultatif « Description » reste facultatif et permettra juste de préciser l'erreur (les éléments fondamentaux étant précisés dans l'un des deux champs précédents). Il devra contenir une description de l’erreur ainsi que le champ incriminé, par exemple : "Erreur \[nom du champ\] : \[Raison de l’erreur avec valorisation reçue\]".</span> |
-|------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | R130 | <span class="mark">De façon à systématiser les messages d'erreur, le champ « **OtherError** » sera structuré en débutant par un code prédéfini entre crochets, suivi d'un texte explicatif.</span>                                                                                                                                                                            |
-
-</div>
 
 <span class="mark">La liste des codes prédéfinis est la suivante
 :</span>
@@ -2564,12 +2537,9 @@ non qu'il n'y a pas de réponse.</span>
 - <span class="mark">**\[INTERNAL_ERROR\]** : erreur non identifiée,
   mais empêchant la fourniture d'un résultat.</span>
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | R135 | <span class="mark">De façon à assurer une homogénéité de comportement dans le traitement des erreurs, il est convenu des comportements suivants :</span> |
-|------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-
-</div>
 
 | **<span class="mark">Erreur</span>**                              | **<span class="mark">Comportement</span>**                                                                                                                                 |
 |-------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -2588,14 +2558,11 @@ non qu'il n'y a pas de réponse.</span>
 <span class="mark">Il n'y a pas d'obligation pour un système d'être en
 mesure de remonter chacune de ces erreurs.</span>
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | R140 | <span class="mark">Toutefois, en cas d'anomalie, les systèmes devront s'astreindre à utiliser le code correspondant au problème rencontré pour le signaler (et ce en rapport avec leurs capacités et limitations de détection d'anomalie, ce qui signifie qu'ils ne sont pas tenus de remonter une erreur qu'ils ne savent pas identifier).</span> |
-|------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | R145 | <span class="mark">Les erreurs rencontrées devront de plus être conservées dans des fichiers (fichier type « log ») tant au niveau des systèmes serveurs que des systèmes clients, de façon à permettre une analyse « post-mortem » et d’envisager d'éventuels correctifs ultérieurs.</span>                                                       |
 | R150 | <span class="mark">La durée minimale de conservation des fichiers « log » sera définie dans le cadre des projets ; on peut toutefois considérer que **3** mois est une valeur acceptable et **1** an une valeur maximale.</span>                                                                                                                   |
-
-</div>
 
 <span class="mark">La remontée d'erreur n'a en effet d'intérêt que si on
 l’utilise pour comprendre et corriger les causes des anomalies. Cela
@@ -2604,13 +2571,10 @@ d’exploitation puis dispatchées, après une première analyse, vers les
 partenaires, les industriels ou tout intervenant susceptible d’y
 apporter un remède.</span>
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | R155 | <span class="mark">Dans le cas où une requête ne reçoit pas de réponse, une erreur pourra être déclarée. Cette anomalie sera mentionnée dans le « log » d'erreur du client. Le délai d'attente (« timeout » avant identification d'une panne) est fixé par défaut à une minute (cette valeur « par défaut » pourra être ajustée localement, notamment au regard du délai « normal » de rafraîchissement des données).</span> |
-|------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | R160 | <span class="mark">*ATTENTION* : il est tout à fait possible que la réponse arrive finalement, mais après le délai imparti, le système client pourra alors décider de la prendre en compte ou de l'ignorer (à définir localement dans l'implémentation du système).</span>                                                                                                                                                   |
-
-</div>
 
 ### Identification des services disponibles
 
@@ -2632,16 +2596,11 @@ façon indispensable pour identifier la liste des serveurs SIRI à
 contacter (il suffit alors, pour chaque serveur, de préciser la liste
 des services disponibles).</span>
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | R165 | <span class="mark">De façon à ne pas alourdir le développement des systèmes la possibilité de « **Capability Checking** » proposée par SIRI n'est pas retenue, au profit d'un système non dynamique basé sur des fichiers de configuration (l'aspect dynamique et automatique ne présente pas d'intérêt particulier dans le cadre France).</span> |
-|------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-
-</div>
 
 ### Compression
-
-<div class="no_h">
 
 <table>
 <colgroup>
@@ -2650,28 +2609,27 @@ des services disponibles).</span>
 </colgroup>
 <thead>
 <tr class="header">
-<th>R170</th>
-<th><p><mark>De façon à limiter la taille des messages, une compression
-de type Gzip (proposée par SIRI) sera utilisée.</mark></p>
-<p><mark>Dans le contexte de l'utilisation de SOAP sur le protocole
-HTTP, elle sera mise en œuvre par les serveurs HTTP généralement par
-simple configuration.</mark></p></th>
+<th>Numéro</th>
+<th>Intitulé de la règle</th>
 </tr>
 </thead>
 <tbody>
+<tr class="odd">
+<td>R170</td>
+<td><p><mark>De façon à limiter la taille des messages, une compression
+de type Gzip (proposée par SIRI) sera utilisée.</mark></p>
+<p><mark>Dans le contexte de l'utilisation de SOAP sur le protocole
+HTTP, elle sera mise en œuvre par les serveurs HTTP généralement par
+simple configuration.</mark></p></td>
+</tr>
 </tbody>
 </table>
 
-</div>
-
 ### Encodage des caractères
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | R175 | <span class="mark">Les différentes chaines de caractères présentent dans les données XML seront encodées exclusivement en UTF-8 (abréviation de l’anglais Universal Character Set Transformation Format - 8 bits sans Bit-Order-Mark (BOM)).</span> |
-|------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-
-</div>
 
 <span class="mark">Techniquement cela se traduira, si l'on souhaite
 être explicite, par un `<?xml version="1.0"
@@ -2731,13 +2689,10 @@ partenaires impliqués dans l'échange.
 différente suivant qu'on les utilise dans le service StopMonitoring ou
 le service VehicleMonitoring.</span>
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | R180 | <span class="mark">Le « PreviousCall » n'a pas été retenu par le profil France et ne doit donc pas être utilisé.</span>                                                                                                                                                                         |
-|------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | R185 | <span class="mark">Le « MonitoredCall» correspond à l'arrêt pour lequel on a fait l'interrogation (et n'est donc en aucun cas lié à la position du véhicule). Les « OnwardCall » correspondent alors à tous les arrêts suivant ce « MonitoredCall» dans le cadre des courses concernées.</span> |
-
-</div>
 
 <span class="mark">Dans le cas du service VehicleMonitoring le
 « MonitoredCall» correspond au dernier arrêt marqué ou à l'arrêt où se
@@ -4494,21 +4449,15 @@ panneaux d'affichage.
 
 ## Stop Monitoring
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | SM005 | <span class="mark">La notion de «niveau de détail » (Detail Level) proposée pour ce service par SIRI n'est pas retenue pour le profil SIRI France.</span> |
-|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-
-</div>
 
 ### Matrice de capacité
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | SM010 | <span class="mark">Cette matrice n'est pas échangée dans le cadre du profil France :</span> |
-|-------|---------------------------------------------------------------------------------------------|
-
-</div>
 
 <span class="mark">Cette,matrice est présentée ici pour indiquer les
 principales fonctions retenues pour le service (les explications ne sont
@@ -4585,15 +4534,12 @@ heures de passage:</span>
   ou de départ calculée par le SAE sur la base de la progression du
   véhicule et du commandé (ou modifié en cours d'exploitation).</span>
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | SM020 | <span class="mark">Il n'est pas obligatoire de diffuser avant le départ du véhicule l'horaire théorique modifié du jour même ou modifié en cours d'exploitation suite à une régulation. Cette information peut par contre être renseignée dans l' «Expected(Departure/Arrival)Time», le champ étant par la suite mis à jour en fonction de l'avancement du véhicule.</span>                                                                                                                                                                                                                                                            |
-|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | SM025 | <span class="mark">En mode requête classique, les heures de passage à l'arrêt ne sont fournies que tant que le véhicule est en amont de l’arrêt ou à l’arrêt ; dès lors qu’il a quitté l’arrêt, aucune information concernant ce véhicule à cet arrêt n'est plus fournie (dans la limite ci-dessous).</span>                                                                                                                                                                                                                                                                                                                           |
 | SM030 | <span class="mark">En mode abonnement, une notification est envoyée lorsque le véhicule a quitté l’arrêt, en utilisant la structure « MonitoredStopVisitCancellation ». Ceci permet de signaler aux diffuseurs que le prochain passage en question doit être retiré des medias de diffusion (on utilisera donc pas le champ "ActualDepartureTime" à cet effet). En complément, une notification est aussi réalisée lors de l'arrivée au dernier arrêt (En effet, il n'y aura pas de notification de départ dans ce cas: on notifiera alors un « MonitoredStopVisitCancellation » au moment de l'arrivée du véhicule à l'arrêt).</span> |
 | SM040 | <span class="mark">En situation perturbée il peut arriver qu'une information «Expected(Departure/Arrival)Time» soit antérieure à l’heure courante. Toutefois il est précisé qu'en tout état de cause, un temps d’attente inférieur ou égal à 0, induit par une telle information, doit être diffusé comme un temps d’attente égal à 0 (et probablement accompagné d'une indication de retard).</span>                                                                                                                                                                                                                                  |
-
-</div>
 
 <span class="mark">SIRI propose des statuts de départ et d'arrivée pour
 qualifier l'horaire calculé par rapport à l'horaire planifié. Le tableau
@@ -4628,39 +4574,39 @@ arrêt d'une course :</span>
 
 Note concernant les cas ou il n'y a pas ou plus d'information:
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | SM045 | <span class="mark">S'il n'y a de réponse à une requête « Stop monitoring » car elle intervient après le dernier passage de la journée, le producteur doit dans la mesure du possible fournir une information via le service « General message ». Il est donc recommandé que le client, s'il n'obtient pas de réponse au « Stop monitoring », fasse dans la foulée une requête au « General message ».</span> |
-|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | SM050 | <span class="mark">Dans le cas des déviations : pour les arrêts non desservis, il conviendra aussi de fournir une information via le service « Situation Exchange » (SX) (la réponse à « Stop monitoring n'est toutefois pas forcément vide si la déviation est temporaire ») ou le service « General Message » si le SX n’est pas implémenté.</span>                                                        |
-
-</div>
 
 Note concernant les annulations de passage :
 
 <span class="mark">Concernant les informations permettant d'indiquer
 l'annulation d'un passage il est précisé que:</span>
 
-<table class="no_h">
+<table>
 <colgroup>
 <col style="width: 9%" />
 <col style="width: 90%" />
 </colgroup>
 <thead>
 <tr class="header">
-<th>SM055</th>
-<th><p>Mode requête</p>
-<ul>
-<li><p>La réponse positionne à « Cancelled » le champ « ArrivalStatus »
-et/ou « DepartureStatus » dans « MonitoredCall » jusqu’à l’heure
-d’arrivée théorique</p></li>
-<li><p>Puis aucune information n'est plus fournie pour cette
-course.</p></li>
-</ul></th>
+<th>Numéro</th>
+<th>Intitulé de la règle</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td>SM055</td>
+<td><p>Mode requête</p>
+<ul>
+<li><p>La réponse positionne à « Cancelled » le champ « ArrivalStatus »
+et/ou « DepartureStatus » dans « MonitoredCall » jusqu'à l'heure
+d'arrivée théorique</p></li>
+<li><p>Puis aucune information n'est plus fournie pour cette
+course.</p></li>
+</ul></td>
+</tr>
 <td>SM060</td>
 <td><p><mark>Mode abonnement</mark></p>
 <ul>
@@ -4927,12 +4873,9 @@ remontées.</mark></p></td>
 
 ### Requête multiple d'information temps réel au point d'arrêt en utilisant SOAP
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | SM065 | <span class="mark">Il existe plusieurs façons de réaliser des requêtes d'information temps réel pour plusieurs points d'arrêt. Toutefois seule la solution ***GetSiri*** (voir ci-dessous) est recommandée par le profil FR, les autres solutions ne pouvant être maintenues que pour compatibilité ascendante.</span> |
-|-------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-
-</div>
 
 Le service SOAP ***GetSiri*** *(introduit par SIRI 2)* est celui qui
 doit être utilisé pour les requêtes multiples d'information temps réel
@@ -6065,11 +6008,11 @@ informations.</mark></p></td>
 vont être étendus dans le cadre des services « *Facility Monitoring* »
 et « *Situation Exchange* ».</span>
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | SM-14 | <span class="mark">Seule la référence à un événement sera retenue, les informations complémentaires pour l'état des équipements et les perturbations seront déterminées dans le cadre du service « *Situation Exchange* ».</span> |
-|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 
+<div class="no_h">
 
 | *Situation* | ***<span class="mark">SituationRef</span>*** | 0:\* | *SituationCode* | Identifiant (externe) de l'événement qui est la cause des modifications horaires indiquées. |
 |-------------|----------------------------------------------|------|-----------------|---------------------------------------------------------------------------------------------|
@@ -9907,12 +9850,9 @@ perturbations.</td>
 </tbody>
 </table>
 
-<div class="no_h">
-
+| Numéro | Intitulé de la règle |
+|--------|----------------------|
 | SX-3 | Les délais sont exprimés uniquement sous la forme d’une durée |
-|------|---------------------------------------------------------------|
-
-</div>
 
 ###### Description de l’enum ‘Conditions’
 
