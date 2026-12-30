@@ -1,33 +1,6 @@
 # Partie III. Description détaillée des messages
 
-Les paragraphes ci-dessous présentent les services retenus dans le cadre
-du profil SIRI France d’un point de vue « description technique des
-messages ».
 
-Le principe de ces services a déjà été présenté en amont dans ce
-document, ce qui est présenté ici correspond aux tableaux détaillés des
-services que l'on trouve dans le document « SIRI-Partie 3 », traduit en
-français (seules les descriptions sont traduites, les noms des éléments
-et leurs types restent en anglais, car c'est ainsi qu'on les retrouvera
-dans l'échange XML) et précisant l'utilisation des différents champs, le
-maintien ou non de leur caractère facultatif, etc.
-
-- <span class="mark">Les éléments retenus pour le profil sont surlignés
-  en Gris.</span>
-
-- Les éléments non retenus pour le profil sont en
-  <span class="m_excl">texte masqué surligné bleu</span>
-
-- Les éléments ne comportant aucune marque font partie du profil
-  conformément aux spécifications de la norme SIRI.
-
-L’ensemble des services présentés s’appuie sur la norme SIRI en version
-2.1.
-
-Des mises à jour de version de SIRI pourront être envisagées, au fur et
-à mesure des évolutions et corrections de SIRI. Toutefois, la prise en
-compte d’une nouvelle version de SIRI ne pourra être réalisée que si
-elle a été validée par une mise à jour du présent document.
 
 ## Estimated Timetable
 
